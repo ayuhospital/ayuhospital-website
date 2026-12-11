@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayuhospital.github.io/ayuhospital-website/sitemap.xml
